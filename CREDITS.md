@@ -5,5 +5,5 @@ a business's official site.
 
 | Asset | Source | Licence |
 |---|---|---|
-| Hero photo (`<demo>/assets/hero.webp`): outdoor air-conditioning units on a house wall | Erik Mclean, https://www.pexels.com/photo/41253546/ | Pexels License (https://www.pexels.com/license/): free to use, commercial use allowed, attribution not required |
+| Font: Figtree 400, 600, 800 (`<demo>/assets/figtree-*.woff2`, latin subset) | Erik D. Kennedy, https://github.com/erikdkennedy/figtree | SIL Open Font License 1.1 ([OFL-figtree.txt](OFL-figtree.txt)) |
 | Icons | Lucide, https://lucide.dev | ISC |
